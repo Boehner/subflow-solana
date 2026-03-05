@@ -1,0 +1,18 @@
+[package]
+name = "subflow"
+version = "0.1.0"
+description = "SubFlow: decentralized content subscription platform on Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "subflow"
+
+[features]
+no-entrypoint = []
+no-idl = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.31.0"

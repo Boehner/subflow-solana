@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gradient-start: #0f0c29;
+  --gradient-mid: #302b63;
+  --gradient-end: #24243e;
+}
+
+body {
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-mid), var(--gradient-end));
+  min-height: 100vh;
+  color: white;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Solana-style glass cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}
+
+/* Solana purple gradient button */
+.btn-solana {
+  background: linear-gradient(135deg, #9945FF, #14F195);
+  color: white;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 12px 28px;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-solana:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(153, 69, 255, 0.4);
+}
+
+.btn-solana:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Success green (SubFlow accent) */
+.accent-green { color: #14F195; }
+.accent-purple { color: #9945FF; }
+
+/* Plan card hover */
+.plan-card {
+  transition: all 0.2s;
+}
+.plan-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(153, 69, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(153, 69, 255, 0.2);
+}
